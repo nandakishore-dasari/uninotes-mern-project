@@ -1,0 +1,10 @@
+# Ignore backend dependencies and secrets
+uninotes-backend/node_modules
+uninotes-backend/.env
+
+# Ignore frontend dependencies and secrets
+uninotes-frontend/node_modules
+uninotes-frontend/.env
+
+# Ignore frontend build files
+uninotes-frontend/dist
